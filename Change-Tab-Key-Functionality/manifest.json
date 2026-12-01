@@ -1,0 +1,10 @@
+{
+	"id": "Change-Tab-Key-Functionality",
+	"name": "Change Tab Key Functionality",
+	"version": "1.0.0",
+	"minAppVersion": "0.0.0",
+	"description": "Plugin that changes the default behaviour of the tab key from 'indent' to 'command+right arrow key'",
+	"author": "billy-bg",
+	"authorUrl": "https://github.com/billy-bg",
+	"isDesktopOnly": false
+}

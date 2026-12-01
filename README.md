@@ -1,12 +1,13 @@
-# Restore Tab Key (Obsidian plugin)
+# Change Tab Key Functionality (Obsidian plugin)
 
-Redistribution of the **Restore Tab Key** Obsidian plugin (v1.18.6) by [jerrymk](https://github.com/jrymk).
-Original source: https://github.com/jrymk/restore-tab-key — licensed under GPL-3.0 (see `LICENSE`).
+A customised build of the [Change Tab Key Functionality](https://github.com/billy-bg/Change-Tab-Key-Functionality) Obsidian plugin by billy-bg (MIT, see `LICENSE`).
 
-Makes the Tab key insert a tab character in the editor.
+- **Tab** — jumps the cursor to the end of the current line (handy for getting out of brackets / LaTeX).
+- **Shift+Tab** — inserts a tab at the start of the line (indent).
 
 ## Install
 
-1. Download `restore-tab-key.zip` from the [latest release](../../releases/latest).
-2. Unzip it into your vault's `.obsidian/plugins/` folder (you should get `.obsidian/plugins/restore-tab-key/`).
-3. In Obsidian: Settings → Community plugins → enable **Restore Tab Key**.
+1. Download `change-tab-key-functionality.zip` from the [latest release](../../releases/latest).
+2. Unzip it into your vault's `.obsidian/plugins/` folder (you should get `.obsidian/plugins/Change-Tab-Key-Functionality/` containing `main.js` and `manifest.json`).
+3. In Obsidian: Settings → Community plugins → turn off Restricted mode if needed, reload the list, and enable **Change Tab Key Functionality**.
+4. Disable any other plugin that remaps Tab (e.g. Restore Tab Key), otherwise they conflict.
